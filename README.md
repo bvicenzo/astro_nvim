@@ -59,6 +59,8 @@ See https://github.com/bvicenzo/astro_nvim/blob/master/lua/user/options.lua.
 
 See https://github.com/bvicenzo/astro_nvim/blob/master/lua/plugins/mappings.lua.
 
+Coming from Vim (coc, NERDTree, fzf)? See the **[Vim migration guide](guides/vim-migration.md)** for the full map of old shortcuts to the ones here.
+
 ## Plugins
 
 Add a lua module at [plugins](https://github.com/bvicenzo/astro_nvim/tree/master/lua/plugins) folder.
@@ -71,4 +73,5 @@ Add a lua module at [plugins](https://github.com/bvicenzo/astro_nvim/tree/master
 ## Guides
 
 - **[Flutter Development](guides/flutter.md)** - Complete guide for Flutter/Dart development in AstroNvim
+- **[Vim Migration](guides/vim-migration.md)** - Old Vim (dotvim) shortcuts and where to find them in AstroNvim
 
