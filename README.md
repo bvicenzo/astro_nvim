@@ -74,4 +74,5 @@ Add a lua module at [plugins](https://github.com/bvicenzo/astro_nvim/tree/master
 
 - **[Flutter Development](guides/flutter.md)** - Complete guide for Flutter/Dart development in AstroNvim
 - **[Vim Migration](guides/vim-migration.md)** - Old Vim (dotvim) shortcuts and where to find them in AstroNvim
+- **[WSL Install](guides/wsl-install.md)** - Step by step to install everything on Windows (WSL/Ubuntu) using mise
 
