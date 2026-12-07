@@ -1,1 +1,4 @@
 lazy-lock.json
+
+# Configurações locais de cada máquina (packs de linguagem, ajustes pessoais)
+lua/plugins/local.lua
